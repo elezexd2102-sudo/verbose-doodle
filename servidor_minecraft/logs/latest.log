@@ -1,0 +1,219 @@
+[03:32:21] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[03:32:23] [ServerMain/INFO]: Loaded 1461 recipes
+[03:32:23] [ServerMain/INFO]: Loaded 1574 advancements
+[03:32:23] [Server thread/INFO]: Starting minecraft server version 1.21.10
+[03:32:23] [Server thread/INFO]: Loading properties
+[03:32:23] [Server thread/INFO]: Default game type: SURVIVAL
+[03:32:23] [Server thread/INFO]: Generating keypair
+[03:32:23] [Server thread/INFO]: Starting Minecraft server on *:25565
+[03:32:23] [Server thread/INFO]: Using epoll channel type
+[03:32:23] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[03:32:23] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[03:32:23] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[03:32:23] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[03:32:23] [Server thread/INFO]: Preparing level "world"
+[03:32:23] [Server thread/INFO]: Loading 0 persistent chunks...
+[03:32:23] [Server thread/INFO]: Preparing spawn area: 100%
+[03:32:23] [Server thread/INFO]: Time elapsed: 16 ms
+[03:32:23] [Server thread/INFO]: Done (0.331s)! For help, type "help"
+[03:32:35] [Server thread/INFO]: ItsMateo32[/127.104.2.218:59223] logged in with entity id 43 at (0.5, 80.0, 10.5)
+[03:32:35] [Server thread/INFO]: ItsMateo32 joined the game
+[03:32:35] [Server thread/INFO]: Vinitoo22[/127.107.239.0:54541] logged in with entity id 44 at (-6.5, 86.0, -3.5)
+[03:32:35] [Server thread/INFO]: Vinitoo22 joined the game
+[03:32:35] [Server thread/INFO]: Tilinsolitario12[/127.34.231.56:36741] logged in with entity id 48 at (-6.5, 92.0, -9.5)
+[03:32:35] [Server thread/INFO]: Tilinsolitario12 joined the game
+[03:33:47] [Server thread/INFO]: Vinitoo22 was slain by Tilinsolitario12
+[03:34:18] [Server thread/INFO]: ItsMateo32 has made the advancement [Stone Age]
+[03:35:01] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Stone Age]
+[03:35:09] [Server thread/INFO]: ItsMateo32 has made the advancement [Getting an Upgrade]
+[03:35:18] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Getting an Upgrade]
+[03:35:25] [Server thread/INFO]: Naffo[/127.26.112.194:56807] logged in with entity id 1153 at (-1.5, 88.0, 6.5)
+[03:35:25] [Server thread/INFO]: Naffo joined the game
+[03:36:01] [Server thread/INFO]: Naffo was slain by ItsMateo32
+[03:36:06] [Server thread/INFO]: Vinitoo22 was slain by ItsMateo32
+[03:36:12] [Server thread/INFO]: Naffo was slain by ItsMateo32
+[03:36:39] [Server thread/INFO]: [Not Secure] <Vinitoo22> venga
+[03:36:42] [Server thread/INFO]: [Not Secure] <Vinitoo22> pof
+[03:36:44] [Server thread/INFO]: [Not Secure] <ItsMateo32> venga hdp
+[03:37:35] [Server thread/INFO]: Vinitoo22 has made the advancement [Stone Age]
+[03:37:45] [Server thread/INFO]: Vinitoo22 has made the advancement [Getting an Upgrade]
+[03:37:52] [Server thread/INFO]: Vinitoo22 has made the advancement [Monster Hunter]
+[03:41:11] [Server thread/INFO]: ItsMateo32 has made the advancement [Monster Hunter]
+[03:43:50] [Server thread/INFO]: Incorrect argument for command
+[03:43:50] [Server thread/INFO]: ... Vinitoo22 <--[HERE]
+[03:44:01] [Server thread/INFO]: Made Vinitoo22 a server operator
+[03:44:18] [Server thread/INFO]: Vinitoo22 has made the advancement [Acquire Hardware]
+[03:45:17] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[03:46:07] [Server thread/INFO]: Naffo has made the advancement [Getting an Upgrade]
+[03:46:14] [Server thread/INFO]: Naffo has made the advancement [Stone Age]
+[03:46:26] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[03:48:50] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Acquire Hardware]
+[03:51:37] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Monster Hunter]
+[03:54:02] [Server thread/INFO]: Vinitoo22 has made the advancement [Suit Up]
+[03:55:46] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Not Today, Thank You]
+[03:55:51] [Server thread/INFO]: ItsMateo32 has made the advancement [Not Today, Thank You]
+[03:56:47] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=94, y=112, z=246} ja{x=92, y=111, z=246}
+[03:56:47] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=93, y=113, z=247} ja{x=92, y=111, z=248}
+[03:56:48] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=92, y=113, z=245} ja{x=91, y=111, z=244}
+[03:56:48] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=92, y=113, z=245} ja{x=91, y=111, z=244}
+[03:56:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=93, y=113, z=242} ja{x=94, y=111, z=241}
+[03:56:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=96, y=113, z=242} ja{x=97, y=111, z=242}
+[03:56:50] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=95, y=112, z=244} ja{x=97, y=111, z=246}
+[04:00:11] [Server thread/INFO]: ItsMateo32 has made the advancement [Acquire Hardware]
+[04:00:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=150, y=65, z=261} ja{x=149, y=63, z=261}
+[04:00:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=149, y=65, z=260} ja{x=149, y=63, z=261}
+[04:00:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=149, y=65, z=260} ja{x=149, y=63, z=261}
+[04:00:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=149, y=65, z=260} ja{x=149, y=63, z=261}
+[04:00:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=151, y=65, z=259} ja{x=149, y=63, z=261}
+[04:00:50] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=156, y=65, z=255} ja{x=155, y=63, z=255}
+[04:00:50] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=156, y=65, z=255} ja{x=155, y=63, z=255}
+[04:01:29] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=295, y=65, z=245} ja{x=296, y=63, z=246}
+[04:01:29] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=295, y=65, z=245} ja{x=296, y=63, z=246}
+[04:01:29] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=295, y=65, z=245} ja{x=296, y=63, z=246}
+[04:01:37] [Server thread/INFO]: Naffo fell from a high place
+[04:02:18] [Server thread/INFO]: Vinitoo22 has made the advancement [Sweet Dreams]
+[04:02:40] [Server thread/INFO]: Naffo fell from a high place
+[04:02:44] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=4, y=89, z=8}
+[04:02:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=359, y=64, z=286} ja{x=359, y=62, z=286}
+[04:02:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=359, y=64, z=286} ja{x=359, y=62, z=286}
+[04:02:56] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=362, y=64, z=288} ja{x=362, y=62, z=288}
+[04:03:20] [Server thread/INFO]: Vinitoo22 has made the advancement [Ice Bucket Challenge]
+[04:03:20] [Server thread/INFO]: Vinitoo22 has made the advancement [Isn't It Iron Pick]
+[04:03:43] [Server thread/INFO]: Naffo fell from a high place
+[04:03:49] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=91, z=1}
+[04:03:50] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=92, z=1}
+[04:03:54] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=10, y=92, z=1}
+[04:03:54] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=92, z=1}
+[04:04:02] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-7, y=86, z=13}
+[04:04:02] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-7, y=87, z=12}
+[04:04:35] [Server thread/INFO]: Naffo fell from a high place
+[04:04:43] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=8, y=87, z=-9}
+[04:04:43] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=8, y=87, z=-10}
+[04:04:44] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=8, y=87, z=-11}
+[04:04:44] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=87, z=-11}
+[04:04:44] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=87, z=-11}
+[04:04:44] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=87, z=-12}
+[04:04:44] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=9, y=87, z=-12}
+[04:04:51] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=11, y=87, z=-17} ja{x=11, y=87, z=-16}
+[04:04:51] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=11, y=87, z=-17} ja{x=10, y=87, z=-16}
+[04:04:51] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=11, y=87, z=-17} ja{x=9, y=87, z=-16}
+[04:04:52] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=11, y=87, z=-17} ja{x=9, y=87, z=-16}
+[04:05:17] [Server thread/INFO]: Naffo was doomed to fall by Zombie
+[04:05:20] [Server thread/INFO]: ItsMateo32 has made the advancement [Suit Up]
+[04:05:20] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=6, y=86, z=6}
+[04:05:43] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-1, y=86, z=-3}
+[04:05:43] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-1, y=86, z=-3}
+[04:06:06] [Server thread/INFO]: Vinitoo22 has made the advancement [Not Today, Thank You]
+[04:06:39] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=19, y=89, z=-11} ja{x=15, y=91, z=-15}
+[04:06:40] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=19, y=89, z=-11} ja{x=16, y=89, z=-13}
+[04:06:43] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=19, y=89, z=-11} ja{x=11, y=89, z=-10}
+[04:06:43] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=19, y=89, z=-11} ja{x=11, y=89, z=-10}
+[04:06:43] [Server thread/INFO]: Naffo was slain by Zombie
+[04:06:54] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=83, z=8}
+[04:06:54] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=84, z=8}
+[04:06:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=82, z=5}
+[04:06:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-3, y=82, z=6}
+[04:06:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-4, y=83, z=5}
+[04:06:57] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-10, y=80, z=4}
+[04:06:58] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-10, y=81, z=3}
+[04:06:58] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-9, y=81, z=4}
+[04:06:58] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-10, y=80, z=4}
+[04:06:58] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-10, y=81, z=3}
+[04:07:04] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-4, y=86, z=-6}
+[04:07:04] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-4, y=86, z=-6}
+[04:07:04] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-3, y=86, z=-7}
+[04:07:04] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=86, z=-7}
+[04:07:04] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=86, z=-7}
+[04:07:05] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-3, y=89, z=-8}
+[04:07:05] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-3, y=88, z=-8}
+[04:07:05] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=86, z=-6}
+[04:07:05] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=86, z=-6}
+[04:07:06] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=86, z=-5}
+[04:07:06] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-2, y=86, z=-5}
+[04:07:06] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=-1, y=86, z=-5}
+[04:07:06] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=0, y=86, z=-5}
+[04:07:06] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=0, y=86, z=-5}
+[04:07:06] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=0, y=86, z=-5}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=87, z=-12}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=87, z=-13}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=87, z=-13}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=87, z=-13}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=5, y=87, z=-14}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=4, y=87, z=-14}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=4, y=87, z=-15}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=4, y=87, z=-15}
+[04:07:11] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=0, y=0, z=0} ja{x=3, y=87, z=-16}
+[04:07:16] [Server thread/INFO]: ItsMateo32 has made the advancement [Isn't It Iron Pick]
+[04:07:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=-10, y=82, z=-45} ja{x=0, y=86, z=-9}
+[04:07:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=-10, y=82, z=-45} ja{x=0, y=86, z=-10}
+[04:07:55] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=-10, y=82, z=-45} ja{x=-1, y=86, z=-10}
+[04:08:01] [Server thread/INFO]: [Vinitoo22: Teleported Naffo to Vinitoo22]
+[04:08:25] [Server thread/INFO]: Naffo has made the advancement [Suit Up]
+[04:08:36] [Server thread/INFO]: Naffo has made the advancement [Isn't It Iron Pick]
+[04:10:07] [Server thread/INFO]: ItsMateo32 has made the advancement [Hot Stuff]
+[04:11:03] [Server thread/INFO]: ItsMateo32 has made the advancement [Diamonds!]
+[04:11:08] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Isn't It Iron Pick]
+[04:15:46] [Server thread/INFO]: [Vinitoo22: Teleported Tilinsolitario12 to Vinitoo22]
+[04:17:39] [Server thread/INFO]: [Vinitoo22: Teleported ItsMateo32 to Vinitoo22]
+[04:20:08] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Suit Up]
+[04:21:25] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Fishy Business]
+[04:21:47] [Server thread/INFO]: Naffo has made the advancement [Monster Hunter]
+[04:22:00] [Server thread/INFO]: ItsMateo32 has made the advancement [Sweet Dreams]
+[04:22:12] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Sweet Dreams]
+[04:22:14] [Server thread/INFO]: [Not Secure] <Tilinsolitario12> Zzzz
+[04:22:19] [Server thread/INFO]: [Not Secure] <ItsMateo32> tzzzzzzzzzzzz
+[04:23:28] [Server thread/INFO]: Naffo fell from a high place
+[04:23:33] [Server thread/INFO]: Naffo lost connection: Disconnected
+[04:23:33] [Server thread/INFO]: Naffo left the game
+[04:24:33] [Server thread/INFO]: [Not Secure] <Vinitoo22> zzz
+[04:24:43] [Server thread/INFO]: [Not Secure] <Tilinsolitario12> Zzzz
+[04:24:47] [Server thread/INFO]: [Not Secure] <ItsMateo32> zzzzzzzzzzz
+[04:26:21] [Server thread/INFO]: ItsMateo32 has made the advancement [Cover Me with Diamonds]
+[04:27:40] [Server thread/INFO]: Vinitoo22 has made the advancement [Diamonds!]
+[04:29:09] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[04:30:41] [Server thread/WARN]: Mismatch in destroy block pos: ja{x=380, y=63, z=218} ja{x=379, y=62, z=217}
+[04:31:01] [Server thread/INFO]: ItsMateo32 was killed
+[04:31:01] [Server thread/INFO]: [Vinitoo22: Killed ItsMateo32]
+[04:33:35] [Server thread/INFO]: Tilinsolitario12 has made the advancement [Best Friends Forever]
+[04:34:00] [Server thread/INFO]: ItsMateo32 lost connection: Disconnected
+[04:34:00] [Server thread/INFO]: ItsMateo32 left the game
+[04:34:10] [Server thread/INFO]: ItsMateo32[/127.104.2.218:43007] logged in with entity id 35922 at (340.4944628504931, 63.9375, 228.86296627368012)
+[04:34:10] [Server thread/INFO]: ItsMateo32 joined the game
+[04:34:12] [Server thread/INFO]: ItsMateo32 was slain by Iron Golem
+[04:35:18] [Server thread/INFO]: [Not Secure] <Vinitoo22> zzz
+[04:36:01] [Server thread/INFO]: [Not Secure] <Tilinsolitario12> Zzzz
+[04:36:04] [Server thread/INFO]: [Not Secure] <Vinitoo22> kkk
+[04:43:54] [Server thread/INFO]: Vinitoo22 was slain by ItsMateo32
+[04:43:59] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[04:44:00] [Server thread/INFO]: ItsMateo32 has made the advancement [Ice Bucket Challenge]
+[04:44:07] [Server thread/INFO]: Vinitoo22 was slain by ItsMateo32
+[04:44:10] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[04:44:27] [Server thread/INFO]: Vinitoo22 was slain by ItsMateo32
+[04:44:34] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[04:44:44] [Server thread/INFO]: Vinitoo22 was slain by ItsMateo32
+[04:44:47] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[04:44:50] [Server thread/INFO]: Vinitoo22 fell from a high place
+[04:44:53] [Server thread/INFO]: [Vinitoo22: Teleported Vinitoo22 to ItsMateo32]
+[04:44:56] [Server thread/INFO]: ItsMateo32 was doomed to fall by Vinitoo22
+[04:45:21] [Server thread/INFO]: Vinitoo22 has made the advancement [Hot Stuff]
+[04:45:21] [Server thread/INFO]: Vinitoo22 has made the advancement [Cover Me with Diamonds]
+[04:47:40] [Server thread/INFO]: ItsMateo32 lost connection: Disconnected
+[04:47:40] [Server thread/INFO]: ItsMateo32 left the game
+[04:47:42] [Server thread/INFO]: Tilinsolitario12 lost connection: Disconnected
+[04:47:42] [Server thread/INFO]: Tilinsolitario12 left the game
+[04:47:59] [Server thread/INFO]: Vinitoo22 lost connection: Disconnected
+[04:47:59] [Server thread/INFO]: Vinitoo22 left the game
+[04:48:54] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[04:48:54] [Server thread/INFO]: stop<--[HERE]
+[04:48:59] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[04:50:52] [Server thread/INFO]: Stopping the server
+[04:50:52] [Server thread/INFO]: Stopping server
+[04:50:52] [Server thread/INFO]: Saving players
+[04:50:52] [Server thread/INFO]: Saving worlds
+[04:50:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[04:50:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[04:50:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[04:50:52] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[04:50:52] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[04:50:52] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[04:50:52] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
